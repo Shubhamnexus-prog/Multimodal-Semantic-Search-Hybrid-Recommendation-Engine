@@ -19,7 +19,7 @@ ENV/
 .env.*
 !.env.example
 
-# Node
+# Node.js
 node_modules/
 frontend/node_modules/
 frontend/dist/
@@ -43,11 +43,11 @@ desktop.ini
 *.bak
 *.swp
 
-# Model/cache files
+# Model and cache files
 .cache/
 *.onnx
 *.pt
 *.pth
 *.bin
 
-# Keep project data unless intentionally excluded
+# Keep datasets, embeddings, SQLite database and project assets
