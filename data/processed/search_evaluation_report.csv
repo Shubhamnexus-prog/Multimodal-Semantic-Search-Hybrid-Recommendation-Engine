@@ -1,0 +1,5 @@
+query,precision_at_5,recall_at_5,ndcg_at_5,mrr
+gaming laptop,0.0,0.0,0.0,0.1111
+wireless headphones,0.0,0.0,0.0,0.0
+books for programming,0.0,0.0,0.0,0.0
+gaming controller,0.0,0.0,0.0,0.0

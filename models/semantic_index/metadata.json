@@ -1,0 +1,6 @@
+{
+    "model": "BAAI/bge-small-en-v1.5",
+    "product_count": 2000,
+    "embedding_dimension": 384,
+    "fingerprint": "a91ab0debdda648d59d1e8725698d935d11adbd587d3e76401c6dcb7d3b38340"
+}
